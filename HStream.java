@@ -17,7 +17,7 @@ public class HStream {
     private int maxFreq;
     private int freqOneCount;
 
-    // Logging
+    
     private boolean loggingEnabled = false;
     private String logFilePath;
     private static final SimpleDateFormat LOG_SDF = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
@@ -101,7 +101,7 @@ public class HStream {
             pw.println(ts + "," + disease);
             pw.close();
         } catch (Exception e) {
-            // silent - don't disturb workflow
+            
         }
     }
 

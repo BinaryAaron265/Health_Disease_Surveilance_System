@@ -141,7 +141,7 @@ public class HStream {
         return list;
     }
 
-    // === existing helper methods (same as before) ===
+
     private void removeFromFreqOneList(String disease) {
         Node node = nodeMap.remove(disease);
         if (node != null) {
